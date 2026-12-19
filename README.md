@@ -7,6 +7,8 @@ A small set of tests for the person signing off a website move. Pick the check t
 | Before ordering a hosting plan | [Peak disk use](06-storage.md) | A space budget for each step |
 | Before switching on scheduled tasks | [Stock feed overlap](07-cron-jobs.md) | The outcome of a second run |
 | Before changing page addresses | [Printed links](08-redirects.md) | The final page for each old link |
+| Before changing page addresses | [Redirect map](09-redirect-map.md) | A tested result for every old address |
+| On launch day | [Search engine access](10-robots-noindex.md) | robots.txt and response headers from the live site |
 | Before the first campaign | [Traffic peaks](05-capacity.md) | A graph covering the busiest minutes |
 
 ## How to use these checks
